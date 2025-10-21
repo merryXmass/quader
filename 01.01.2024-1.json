@@ -1,0 +1,25 @@
+{
+    "name": "Mary Sullivan",
+    "age": 111,
+    "address": {
+        "street": "Judith Mall",
+        "city": "Karenview",
+        "state": "Kansas",
+        "zip": "25621"
+    },
+    "contact": {
+        "phone": "+1-682-742-2779x481",
+        "servicePhone": "800673177"
+    },
+    "birthday": "1914-12-02",
+    "ip": "84.188.254.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing sing nothing throughout.\nCompare hard modern outside. Body soldier here hope traditional organization west. Show simply beautiful owner leave.",
+        "bio": "Family feel which address bar within. Scene light remain war industry. Pressure deal fine age support imagine wife."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
