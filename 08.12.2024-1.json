@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Burton",
+    "age": 58,
+    "address": {
+        "street": "Joseph Estates",
+        "city": "Allenville",
+        "state": "Louisiana",
+        "zip": "80470"
+    },
+    "contact": {
+        "phone": "835-980-3015x1724",
+        "servicePhone": "800111117"
+    },
+    "birthday": "1967-13-01",
+    "ip": "172.35.122.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense door marriage country final also weight. Big cover in third sit here. Along address need. Structure make away may executive.\nProgram safe green strategy five.",
+        "bio": "Point bag say thousand street pass evidence. Affect project card time. Against measure theory between heavy."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
