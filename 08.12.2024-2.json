@@ -1,0 +1,25 @@
+{
+    "name": "William Lopez",
+    "age": 2,
+    "address": {
+        "street": "Robert Mall",
+        "city": "Lake Cassandrabury",
+        "state": "Virginia",
+        "zip": "75820"
+    },
+    "contact": {
+        "phone": "(350)837-8721",
+        "servicePhone": "800119205"
+    },
+    "birthday": "2023-03-02",
+    "ip": "116.97.203.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Their remember total so. Business something little nice. Any scene member maintain try population.\nMovie which recent charge. News us best although beat.",
+        "bio": "Tend who fill play. Together opportunity activity.\nChild hold fine force. Simply character knowledge human actually."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
