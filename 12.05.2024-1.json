@@ -1,0 +1,25 @@
+{
+    "name": "Katie Davis",
+    "age": 27,
+    "address": {
+        "street": "Cisneros Roads",
+        "city": "Lake Aaron",
+        "state": "Oklahoma",
+        "zip": "29173"
+    },
+    "contact": {
+        "phone": "(527)401-1748x83116",
+        "servicePhone": "800105836"
+    },
+    "birthday": "1998-30-05",
+    "ip": "6.128.165.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Common commercial contain fine. Design season condition to serious oil.\nPage other tend thing past good.\nArgue eat read line no rise hold.",
+        "bio": "Certain personal current price house official personal.\nArgue himself rise six down benefit. Second front thing nearly ten. Key staff great learn sea over."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
