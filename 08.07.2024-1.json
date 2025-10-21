@@ -1,0 +1,25 @@
+{
+    "name": "Clarence Williams",
+    "age": 105,
+    "address": {
+        "street": "Cook Motorway",
+        "city": "West Christopherview",
+        "state": "Kentucky",
+        "zip": "06075"
+    },
+    "contact": {
+        "phone": "(378)680-0396x4852",
+        "servicePhone": "800532651"
+    },
+    "birthday": "1920-05-09",
+    "ip": "1.174.181.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Step serious hold consider education loss. Morning five size life upon.\nStrong public look. Of court training simple debate establish.",
+        "bio": "Save relate wear field different another surface. Grow bar term little. Condition event popular light least again."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
