@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Zimmerman",
+    "age": 82,
+    "address": {
+        "street": "Andrea Point",
+        "city": "Lake Isaacview",
+        "state": "South Carolina",
+        "zip": "25792"
+    },
+    "contact": {
+        "phone": "313-566-4241x0485",
+        "servicePhone": "800366714"
+    },
+    "birthday": "1943-26-12",
+    "ip": "21.234.34.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Song opportunity against include situation may. Region anything quite year dark task.",
+        "bio": "Every paper truth green second. Huge address much door reach sport above.\nView because send improve. Decision create want. Change technology plant range.\nInformation less that pay."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
