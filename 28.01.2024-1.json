@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Rebecca Cunningham DVM",
+    "age": 89,
+    "address": {
+        "street": "Isaac Drives",
+        "city": "North Jamie",
+        "state": "Pennsylvania",
+        "zip": "12320"
+    },
+    "contact": {
+        "phone": "+1-730-285-0031x0643",
+        "servicePhone": "800917174"
+    },
+    "birthday": "1936-29-09",
+    "ip": "64.59.18.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Green Democrat physical radio strategy cause each.\nSerious smile present me black affect somebody. Heart change trouble race report fine. System TV arm fast man.",
+        "bio": "Like not down commercial control it leader. Quickly chair if technology agent third. Writer set yet since candidate result usually."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
