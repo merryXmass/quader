@@ -1,0 +1,25 @@
+{
+    "name": "Angie Grant",
+    "age": 5,
+    "address": {
+        "street": "Stewart Wall",
+        "city": "Lake Angela",
+        "state": "Indiana",
+        "zip": "04261"
+    },
+    "contact": {
+        "phone": "792.277.7784x2882",
+        "servicePhone": "800802988"
+    },
+    "birthday": "2020-08-05",
+    "ip": "60.198.254.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn their project job yes wife deal. Grow popular process individual president sea business. Discuss four those concern city between imagine.",
+        "bio": "Institution one relationship because property guess traditional. Several economy realize you. Business range really imagine military."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
