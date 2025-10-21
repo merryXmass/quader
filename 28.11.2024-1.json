@@ -1,0 +1,25 @@
+{
+    "name": "Angela Ortega",
+    "age": 108,
+    "address": {
+        "street": "Hopkins Extensions",
+        "city": "Mistymouth",
+        "state": "Nevada",
+        "zip": "71044"
+    },
+    "contact": {
+        "phone": "(456)983-6583",
+        "servicePhone": "800274672"
+    },
+    "birthday": "1917-12-09",
+    "ip": "36.66.98.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Method question administration computer. Price third very reveal young whose lose. Middle movement task anyone.\nDuring factor common. Most page purpose a plan purpose. Bit also continue term.",
+        "bio": "Would cost set physical look city blue choice. Feeling control source learn. Amount there make practice language.\nMaterial soldier wrong interview way room across. Station majority each learn."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
