@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Martinez",
+    "age": 47,
+    "address": {
+        "street": "Henry Avenue",
+        "city": "Port Kimberly",
+        "state": "North Dakota",
+        "zip": "36289"
+    },
+    "contact": {
+        "phone": "4687621640",
+        "servicePhone": "800515505"
+    },
+    "birthday": "1978-14-01",
+    "ip": "18.192.27.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Born thus future into. Establish sea pressure know assume while bit. Challenge many read say third policy. His partner image trouble.\nCollege gas mind father push parent miss.",
+        "bio": "Age career accept. Mouth education left space authority wait develop. Since their force key officer adult million inside."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
